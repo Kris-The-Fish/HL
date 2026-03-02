@@ -19,6 +19,8 @@ def instructions():
     """prints instructions"""
 
     print("""
+**** Instructions ****
+
 To begin, choose the number of rounds and either customise 
 the game parameters or go with the default game (where the 
 secret number will be between 1 and 100).
