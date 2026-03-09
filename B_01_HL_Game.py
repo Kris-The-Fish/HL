@@ -15,6 +15,7 @@ def yes_no(question):
             return "no"
         else:
             print("please enter yes / no")
+            
 
 def instructions():
     """prints instructions"""
