@@ -169,6 +169,8 @@ while rounds_played < num_rounds:
 
     print(rounds_heading)
 
+    if mode == "infinite":
+        num_rounds += 1
 
     # round starts here
     # set guesses to zero at the start of each round
@@ -275,5 +277,3 @@ if rounds_played > 0:
 
     print()
     print("Thanks for playing !")
-
-print("kris is a bum and i (Pandora) had to fix half of this bums code ok bye!!!!")
